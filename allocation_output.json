@@ -1,0 +1,237 @@
+{
+  "metadata": {
+    "date": "2024-10-31",
+    "total_trainsets": 35,
+    "inducted_count": 14,
+    "maintenance_count": 21
+  },
+  "model_performance": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "algorithm": "XGBoost Classifier"
+  },
+  "feature_importance": {
+    "Fitness_Valid": 0.0,
+    "JobCard_Open": 0.15821979939937592,
+    "Mileage": 0.15074948966503143,
+    "Branding_Priority": 0.008392415009438992,
+    "Cleaning_Slot": 0.27993324398994446,
+    "Stabling_Space": 0.40270501375198364
+  },
+  "inducted_trainsets": [
+    {
+      "Trainset": "T01",
+      "Mileage": 1230,
+      "Health_Score": 87.7,
+      "Confidence": 0.9096657037734985
+    },
+    {
+      "Trainset": "T03",
+      "Mileage": 875,
+      "Health_Score": 87.9,
+      "Confidence": 0.906039834022522
+    },
+    {
+      "Trainset": "T05",
+      "Mileage": 1125,
+      "Health_Score": 53.8,
+      "Confidence": 0.8939443230628967
+    },
+    {
+      "Trainset": "T07",
+      "Mileage": 785,
+      "Health_Score": 92.2,
+      "Confidence": 0.915166437625885
+    },
+    {
+      "Trainset": "T09",
+      "Mileage": 1310,
+      "Health_Score": 80.2,
+      "Confidence": 0.8641283512115479
+    },
+    {
+      "Trainset": "T11",
+      "Mileage": 955,
+      "Health_Score": 87.1,
+      "Confidence": 0.906039834022522
+    },
+    {
+      "Trainset": "T14",
+      "Mileage": 1240,
+      "Health_Score": 64.3,
+      "Confidence": 0.8901219367980957
+    },
+    {
+      "Trainset": "T16",
+      "Mileage": 810,
+      "Health_Score": 91.9,
+      "Confidence": 0.915166437625885
+    },
+    {
+      "Trainset": "T19",
+      "Mileage": 1005,
+      "Health_Score": 83.3,
+      "Confidence": 0.906039834022522
+    },
+    {
+      "Trainset": "T21",
+      "Mileage": 1465,
+      "Health_Score": 65.3,
+      "Confidence": 0.6643263101577759
+    },
+    {
+      "Trainset": "T25",
+      "Mileage": 1580,
+      "Health_Score": 80.9,
+      "Confidence": 0.6628008484840393
+    },
+    {
+      "Trainset": "T28",
+      "Mileage": 900,
+      "Health_Score": 91.0,
+      "Confidence": 0.915166437625885
+    },
+    {
+      "Trainset": "T30",
+      "Mileage": 1570,
+      "Health_Score": 77.6,
+      "Confidence": 0.6628008484840393
+    },
+    {
+      "Trainset": "T35",
+      "Mileage": 1310,
+      "Health_Score": 83.6,
+      "Confidence": 0.8641283512115479
+    }
+  ],
+  "maintenance_trainsets": [
+    {
+      "Trainset": "T02",
+      "Mileage": 1495,
+      "Health_Score": 3.4,
+      "Confidence": 0.045879170298576355
+    },
+    {
+      "Trainset": "T04",
+      "Mileage": 1580,
+      "Health_Score": 37.5,
+      "Confidence": 0.05797373875975609
+    },
+    {
+      "Trainset": "T06",
+      "Mileage": 1395,
+      "Health_Score": 22.7,
+      "Confidence": 0.05248018726706505
+    },
+    {
+      "Trainset": "T08",
+      "Mileage": 1505,
+      "Health_Score": 26.6,
+      "Confidence": 0.050718728452920914
+    },
+    {
+      "Trainset": "T10",
+      "Mileage": 1400,
+      "Health_Score": 11.0,
+      "Confidence": 0.05104875937104225
+    },
+    {
+      "Trainset": "T12",
+      "Mileage": 1450,
+      "Health_Score": 3.8,
+      "Confidence": 0.045879170298576355
+    },
+    {
+      "Trainset": "T13",
+      "Mileage": 1390,
+      "Health_Score": 46.1,
+      "Confidence": 0.0644141137599945
+    },
+    {
+      "Trainset": "T15",
+      "Mileage": 1335,
+      "Health_Score": 5.0,
+      "Confidence": 0.045879170298576355
+    },
+    {
+      "Trainset": "T17",
+      "Mileage": 1550,
+      "Health_Score": 9.5,
+      "Confidence": 0.05104875937104225
+    },
+    {
+      "Trainset": "T18",
+      "Mileage": 1480,
+      "Health_Score": 41.9,
+      "Confidence": 0.05797373875975609
+    },
+    {
+      "Trainset": "T20",
+      "Mileage": 1525,
+      "Health_Score": 6.4,
+      "Confidence": 0.045879170298576355
+    },
+    {
+      "Trainset": "T22",
+      "Mileage": 1380,
+      "Health_Score": 27.9,
+      "Confidence": 0.050718728452920914
+    },
+    {
+      "Trainset": "T23",
+      "Mileage": 1510,
+      "Health_Score": 18.2,
+      "Confidence": 0.05248018726706505
+    },
+    {
+      "Trainset": "T24",
+      "Mileage": 1415,
+      "Health_Score": 10.8,
+      "Confidence": 0.05104875937104225
+    },
+    {
+      "Trainset": "T26",
+      "Mileage": 1290,
+      "Health_Score": 47.1,
+      "Confidence": 0.19061411917209625
+    },
+    {
+      "Trainset": "T27",
+      "Mileage": 1355,
+      "Health_Score": 8.1,
+      "Confidence": 0.045879170298576355
+    },
+    {
+      "Trainset": "T29",
+      "Mileage": 1430,
+      "Health_Score": 7.4,
+      "Confidence": 0.045879170298576355
+    },
+    {
+      "Trainset": "T31",
+      "Mileage": 1365,
+      "Health_Score": 11.3,
+      "Confidence": 0.05104875937104225
+    },
+    {
+      "Trainset": "T32",
+      "Mileage": 1185,
+      "Health_Score": 44.8,
+      "Confidence": 0.21985900402069092
+    },
+    {
+      "Trainset": "T33",
+      "Mileage": 1255,
+      "Health_Score": 5.8,
+      "Confidence": 0.1434396654367447
+    },
+    {
+      "Trainset": "T34",
+      "Mileage": 1520,
+      "Health_Score": 24.8,
+      "Confidence": 0.05834807828068733
+    }
+  ]
+}

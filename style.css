@@ -1,0 +1,77 @@
+body {
+  background: #f9fafb;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0; padding: 0;
+}
+
+#app { min-height: 100vh; }
+
+.header {
+  background: linear-gradient(90deg, #0066cc 80%, #a855f7);
+  color: #fff; text-align:center;
+  padding: 2rem 1rem 0.5rem;
+  font-size: 2rem; font-weight:bold;
+}
+
+.upload-box {
+  border: 2px dashed #0066cc; background: #f3f4f6;
+  border-radius: 14px; padding: 2rem; width: 95%;
+  text-align: center; cursor: pointer; color: #0066cc;
+  transition:border 0.3s;
+  margin: 32px auto 0;
+  max-width: 450px;
+}
+.upload-box.dragover { border: 2px solid #10b981; }
+input[type=file] { display:none; }
+
+.metrics-section {
+  display:grid; grid-template-columns: repeat(auto-fit, minmax(156px,1fr));
+  gap:1.5rem; margin:2rem 0 1.5rem; max-width:900px; margin-left:auto; margin-right:auto;
+}
+
+.metric-card {
+  background:#fff; border-radius:13px; box-shadow:0 2px 12px #0001;
+  padding:1.5rem 1rem;text-align:center; display:flex;
+  flex-direction:column; align-items:center;
+  font-weight:bold; font-size:1.2rem;
+}
+.metric-value {font-size:2.5rem; margin-bottom:0.3rem; color:#0066cc;}
+
+.card-section {
+  display:flex; flex-wrap:wrap; gap:1.5rem; justify-content:center; margin-top:18px;
+}
+.train-card {
+  background:#fff; border-radius:12px; box-shadow:0 2px 16px #0001;
+  padding:1rem 1.2rem; width:184px;text-align:center;
+  margin-bottom:1rem; transition:.3s; position:relative;
+}
+.train-card.inducted {box-shadow:0 0 0 4px #10b98199;}
+.train-card.maintenance {box-shadow:0 0 0 4px #f59e0b88;}
+.train-id {font-size:1.2rem;font-weight:bold;}
+.health-svg {margin: 0 auto;}
+.mileage-bar {background:#e0e0e0;height:9px;border-radius:4px;margin:6px 0;}
+.mileage-bar-inner {background:#0066cc;height:100%;border-radius:4px;}
+.conf-bar {height:9px;background:#e5e7eb;border-radius:5px;width:100%;margin:8px 0 0;}
+.conf-bar-inner {height:100%;background:#06d6a0;border-radius:5px;}
+.status-badge {
+  display:inline-block; padding:2px 10px; border-radius:5px;margin-top:6px;font-size:0.95rem;color:#fff;
+}
+.badge-green {background:#10b981;}
+.badge-orange {background:#f59e0b;}
+.badge-red {background:#ef4444;}
+
+#feature-importance-section { margin: 3rem 0 1rem; max-width:700px; margin-left:auto;margin-right:auto;}
+.feature-bar {
+  background:linear-gradient(90deg,#d1fae5 10%,#10b981 90%);
+  height:20px;border-radius:10px;transition:width .8s; margin-bottom:3px;
+}
+
+@media(max-width:900px){
+  .card-section {gap:1rem;}
+  .train-card{width:98%;}
+  .metrics-section{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:600px){
+  .card-section,.metrics-section{flex-direction:column;display:block;}
+  .train-card{width:99%;}
+}

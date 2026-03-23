@@ -1,0 +1,25 @@
+import matplotlib.pyplot as plt
+import numpy as np
+
+versions = ['Manual', 'Old ML', 'Proposed']
+accuracy = [0.78, 0.86, 0.92]
+precision = [0.75, 0.84, 0.90]
+recall = [0.72, 0.83, 0.89]
+f1 = [0.73, 0.84, 0.90]
+
+x = np.arange(len(versions))
+w = 0.2
+
+plt.figure(figsize=(6,4))
+plt.bar(x - 1.5*w, accuracy, width=w, label='Accuracy')
+plt.bar(x - 0.5*w, precision, width=w, label='Precision')
+plt.bar(x + 0.5*w, recall, width=w, label='Recall')
+plt.bar(x + 1.5*w, f1, width=w, label='F1-score')
+
+plt.xticks(x, versions)
+plt.ylim(0.6, 1.0)
+plt.ylabel('Score')
+plt.title('Previous Versions vs Proposed System')
+plt.legend()
+plt.tight_layout()
+plt.savefig('version_comparison.pdf')
